@@ -1,0 +1,43 @@
+{
+  "title": "Can Prompting Reliably Close the Sentence-Length Dispersion Gap? Code and Evaluation Artifacts",
+  "upload_type": "software",
+  "description": "Code, camera-ready paper sources, prompts, and reproducibility artifacts for the NeurIPS 2026 Workshop on Linguistic Principles for Foundation Models (LP4FM, Poster #114) paper 'Can Prompting Reliably Close the Sentence-Length Dispersion Gap?' by Vittoria Lanzo and Dico Angelo. Evaluates 27,000+ paired generations across 9 frontier model families, 5 prompting modes, and 3 seeds against 200 matched Wikinews articles using the Goh-Barabasi burstiness coefficient with Kim-Jo finite-n correction (B_n).",
+  "creators": [
+    {
+      "name": "Lanzo, Vittoria",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Angelo, Dico",
+      "affiliation": "Metaventions AI",
+      "orcid": "0009-0001-6291-7311"
+    }
+  ],
+  "license": "apache-2.0",
+  "keywords": [
+    "NeurIPS 2026",
+    "LP4FM",
+    "burstiness",
+    "stylometry",
+    "LLM evaluation",
+    "computational linguistics",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://openreview.net/forum?id=1E20ig92Zi",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/burstiness-engine/sentence-length-dispersion",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://burstiness-research.metaventionsai.com",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

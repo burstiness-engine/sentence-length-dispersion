@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this benchmark code or evaluation artifacts, please cite the NeurIPS 2026 LP4FM workshop paper below."
+title: "Can Prompting Reliably Close the Sentence-Length Dispersion Gap? Code and Evaluation Artifacts"
+type: software
+version: "1.0.0"
+date-released: "2026-12-22"
+license: Apache-2.0
+repository-code: "https://github.com/burstiness-engine/sentence-length-dispersion"
+url: "https://burstiness-research.metaventionsai.com"
+authors:
+  - family-names: Lanzo
+    given-names: Vittoria
+    affiliation: "Independent Researcher"
+  - family-names: Angelo
+    given-names: Dico
+    affiliation: "Metaventions AI"
+    orcid: "https://orcid.org/0009-0001-6291-7311"
+keywords:
+  - neurips-2026
+  - lp4fm
+  - burstiness
+  - stylometry
+  - llm-evaluation
+  - computational-linguistics
+  - reproducibility
+preferred-citation:
+  type: conference-paper
+  title: "Can Prompting Reliably Close the Sentence-Length Dispersion Gap?"
+  authors:
+    - family-names: Lanzo
+      given-names: Vittoria
+      affiliation: "Independent Researcher"
+    - family-names: Angelo
+      given-names: Dico
+      affiliation: "Metaventions AI"
+      orcid: "https://orcid.org/0009-0001-6291-7311"
+  collection-title: "NeurIPS 2026 Workshop on Linguistic Principles for Foundation Models (LP4FM)"
+  year: 2026
+  url: "https://openreview.net/forum?id=1E20ig92Zi"
