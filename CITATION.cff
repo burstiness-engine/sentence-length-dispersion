@@ -4,6 +4,14 @@ title: "Can Prompting Reliably Close the Sentence-Length Dispersion Gap? Code an
 type: software
 version: "1.0.0"
 date-released: "2026-12-22"
+doi: "10.5281/zenodo.25546569"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25546568"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25546569"
+    description: "Version 1.0.0 archive"
 license: Apache-2.0
 repository-code: "https://github.com/burstiness-engine/sentence-length-dispersion"
 url: "https://burstiness-research.metaventionsai.com"
