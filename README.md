@@ -1,5 +1,9 @@
 # Can Prompting Reliably Close the Sentence-Length Dispersion Gap? Code and evaluation artifacts
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25546569-a855f7?style=for-the-badge&logo=zenodo&logoColor=white&labelColor=0d1117)](https://doi.org/10.5281/zenodo.25546569)
+[![OpenReview](https://img.shields.io/badge/OpenReview-1E20ig92Zi-00d9ff?style=for-the-badge&labelColor=0d1117)](https://openreview.net/forum?id=1E20ig92Zi)
+[![Dataset](https://img.shields.io/badge/HF_Dataset-27K_Generations-00d9ff?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=0d1117)](https://huggingface.co/datasets/burstiness-engine/sentence-length-dispersion)
+
 Artifact repository for the paper "Can Prompting Reliably Close the
 Sentence-Length Dispersion Gap?" (LP4FM @ NeurIPS 2026). Every script and
 evaluation artifact the paper relies on, in source-repository layout, so the
